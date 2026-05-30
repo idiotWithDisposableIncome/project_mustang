@@ -1,0 +1,273 @@
+# Charging System Identification and Rewire Checklist
+
+## Overview
+
+This Mustang appears to have a **Ford external voltage regulator charging system** with a mix of replacement parts. The parts identified so far are:
+
+- **Alternator:** Prestolite `SRP-2182 NEG-GR`
+- **Starter solenoid / relay:** `C7AF-11450-A1`
+- **Voltage regulator:** Motorcraft `D4TF-10316-AA NEG`
+
+The current symptom is:
+
+- Car starts and runs normally
+- Battery does **not** charge while running
+- Car can be jump-started and continues to run
+
+That usually points to one or more of the following:
+
+- incorrect alternator/regulator wiring
+- bad regulator ground
+- open main charging lead
+- field and stator wires swapped or disconnected
+
+---
+
+## What Each Part Is
+
+### Alternator
+The alternator is most likely a **Ford-style externally regulated alternator** with these connections:
+
+- **BAT** — main output stud
+- **FLD** — field terminal
+- **STA** — stator terminal
+- **Case ground** — through housing to engine, sometimes with a dedicated ground wire
+
+### Starter Solenoid / Relay
+The `C7AF-11450-A1` unit is the typical **Ford fender-mounted starter relay**. It does two jobs:
+
+- switches battery power to the starter during cranking
+- serves as a major battery-positive junction point
+
+### Voltage Regulator
+The `D4TF-10316-AA NEG` regulator is a **negative-ground external voltage regulator** using these four terminals:
+
+- **A** — battery sense / battery feed
+- **I** — ignition / indicator lamp circuit
+- **S** — stator input
+- **F** — field output
+
+---
+
+## Correct Charging System Wiring
+
+### Alternator connections
+
+#### 1. BAT terminal
+The heavy output wire on the alternator BAT stud should go to:
+
+- the **battery-side large post** of the starter solenoid
+
+That same large solenoid post should also connect to:
+
+- battery positive cable
+- main vehicle power feed
+- regulator **A** sense wire
+
+#### 2. FLD terminal
+The alternator **FLD** terminal should go to:
+
+- regulator **F** terminal
+
+#### 3. STA terminal
+The alternator **STA** terminal should go to:
+
+- regulator **S** terminal
+
+#### 4. Ground
+The alternator housing must be well grounded to the engine. Also make sure:
+
+- battery negative is grounded to engine/block
+- engine has a good ground strap to body
+- regulator case is grounded to body metal through its mounting
+
+---
+
+## Regulator terminal map
+
+- **A** → battery voltage at all times
+- **I** → switched ignition / ALT warning lamp circuit
+- **S** → alternator STA terminal
+- **F** → alternator FLD terminal
+
+---
+
+## Simple Wiring Diagram
+
+```text
+BATTERY (+)
+   |
+   | heavy cable
+   v
+[Starter Solenoid - battery side large post] <---- heavy charge wire ---- [Alternator BAT]
+                |
+                +---- feed to vehicle electrical system
+                |
+                +---- regulator "A" sense wire
+
+[Regulator F] -------------------------------------- [Alternator FLD]
+[Regulator S] -------------------------------------- [Alternator STA]
+[Regulator I] ---- ignition / ALT light circuit
+[Regulator case] ---- solid ground to body
+
+[Alternator case] ---- ground to engine
+[Engine] ---- ground strap to body
+[Battery (-)] ---- ground to engine/block
+```
+
+---
+
+## Terminal-by-Terminal Rewire Checklist
+
+Use this checklist instead of trusting the existing splices.
+
+### Step 1: Disconnect battery
+- Remove battery negative cable before changing wiring.
+
+### Step 2: Identify alternator terminals
+Identify each alternator connection physically:
+
+- **BAT** = large insulated output stud
+- **FLD** = small terminal for regulator field control
+- **STA** = small terminal for stator signal
+- **Ground** = alternator case and/or dedicated ground wire
+
+If terminals are not marked clearly, trace them before reconnecting.
+
+### Step 3: Wire alternator BAT correctly
+Run or verify a **heavy-gauge wire** from:
+
+- alternator **BAT** stud
+- to the **battery-side large terminal** on the starter solenoid
+
+This wire must be in good condition with clean ring terminals.
+
+### Step 4: Wire field circuit
+Connect:
+
+- alternator **FLD**
+- to regulator **F**
+
+### Step 5: Wire stator circuit
+Connect:
+
+- alternator **STA**
+- to regulator **S**
+
+### Step 6: Wire regulator A terminal
+Connect regulator **A** to a point with **battery voltage at all times**, typically:
+
+- the same battery-side large post on the starter solenoid
+- or the main charging output circuit tied to that post
+
+### Step 7: Wire regulator I terminal
+Connect regulator **I** to the switched ignition / charge indicator circuit.
+
+This terminal should:
+
+- have voltage with **key ON**
+- lose voltage with **key OFF**
+
+### Step 8: Verify grounds
+Confirm all grounding points are clean and tight:
+
+- battery negative to engine/block
+- engine to chassis/body ground strap
+- alternator case to engine
+- regulator mounting screws to bare metal body surface
+
+A poor regulator ground can prevent charging even if every wire is otherwise correct.
+
+---
+
+## How to Identify Mystery Wires With a Multimeter
+
+### Find the main charge wire
+With battery disconnected, check continuity between:
+
+- alternator **BAT** stud wire
+- battery-side large starter solenoid post
+
+This should read near **0 ohms**.
+
+### Find the field wire
+Check continuity between:
+
+- alternator **FLD** wire
+- regulator **F**
+
+### Find the stator wire
+Check continuity between:
+
+- alternator **STA** wire
+- regulator **S**
+
+### Find regulator A
+With battery connected and key off, regulator **A** should show:
+
+- full battery voltage
+
+### Find regulator I
+With key on and engine off, regulator **I** should show:
+
+- switched voltage
+
+---
+
+## Common Wiring Mistakes to Watch For
+
+These are common causes of a no-charge condition:
+
+- regulator **S** and **F** wires swapped
+- regulator **A** not connected to battery voltage
+- regulator mounted on paint or rust with poor ground
+- alternator BAT wire broken, undersized, or disconnected
+- random accessory wires spliced into charging wires
+- stator wire incorrectly connected to starter-solenoid **S** terminal
+- field wire tied directly to battery power
+
+---
+
+## Expected Voltage Checks
+
+### Engine off
+Battery voltage should usually be around:
+
+- **12.4 to 12.7 volts**
+
+### Engine running around 1500 RPM
+Battery voltage should rise to approximately:
+
+- **13.8 to 14.6 volts**
+
+If voltage stays around battery voltage only, the system is still not charging.
+
+---
+
+## Recommended Repair Approach
+
+Because the wiring has been altered and spliced, the cleanest path forward is usually:
+
+1. identify each terminal by function, not by wire color
+2. remove or isolate suspicious splices
+3. rebuild the charging sub-harness if necessary
+4. verify regulator grounding first
+5. test battery voltage before and after startup
+
+---
+
+## Practical Next Step at the Car
+
+Start with these three checks first:
+
+1. confirm alternator **BAT** goes to battery-side solenoid post
+2. confirm alternator **FLD** goes to regulator **F**
+3. confirm alternator **STA** goes to regulator **S**
+
+If those are correct, then verify:
+
+4. regulator **A** has battery voltage all the time
+5. regulator **I** has switched voltage with key on
+6. regulator case is properly grounded
+
+If desired, this document can be followed up with a second markdown file containing a **wire-by-wire diagnostic worksheet** for recording measured voltages and continuity checks at each terminal.
