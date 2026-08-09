@@ -1,7 +1,7 @@
 # Cooling System
 
 ## Current known setup
-The car currently uses a small-radiator cooling arrangement consistent with a standard-cooling setup rather than a larger heavy-duty setup.
+The car uses a small-radiator cooling arrangement consistent with a standard-cooling setup rather than a larger heavy-duty setup. The planned cooling-system refresh was completed between 2026-05-31 and 2026-08-07.
 
 ### Known details
 - Vehicle: 1970 Mustang convertible
@@ -35,13 +35,24 @@ Current understanding:
 - the fan should ideally sit about half in and half out of the shroud opening
 - the fan should be centered in the shroud with safe clearance all around
 
-## Parts ordered
+## Parts installed
 ### From Amazon
-- 20" Core All Aluminum Radiator For 67-70 Ford Mustang/Maverick/Falcon/Mercury Cougar V8 68 69, 3 Row Core Radiators
-- MotoRad 7200-180 Fail-Safe Thermostat, Silver
+- [Cubauto CUB-A-2399 20-inch-core 3-row all-aluminum radiator with cap](https://www.amazon.com/dp/B09NY3TV99)
+- [MotoRad 7200-180 Fail-Safe Thermostat](https://www.amazon.com/dp/B000C5CE0W)
+- [Apobelor 12.5-inch by 1.31-inch radiator-hose support springs, 2-pack](https://www.amazon.com/dp/B0FJRK5PNT)
 
 ### From CJ Pony Parts
 - Engine Fan Shroud 20" Mustang 289/302/351 1967-1969
+
+### Additional parts
+- new upper and lower radiator hoses
+- Apobelor anti-collapse springs installed in the intake-side radiator hose
+
+## Installation results
+- the aftermarket radiator, thermostat, shroud, and hoses were installed successfully
+- part of the lower shroud lip was trimmed to clear the aftermarket radiator
+- operating temperature is reported as good after installation
+- exact temperature readings, fan depth, and blade-clearance measurements still need to be recorded
 
 ## Reasoning behind those choices
 The radiator dimensions appear to match the measured radiator size currently in the car.
@@ -50,8 +61,8 @@ The MotoRad 7200-180 thermostat was selected because the goal was to use a fail-
 
 The 1967-1969 shroud was chosen because, based on the currently installed setup and visible geometry, it appeared to be closer to the existing arrangement than some 1970-specific listings. This may indicate that the engine/front accessory/cooling setup is not strictly 1970-correct.
 
-## Installation checklist
-When installing the new parts, check:
+## Installation checklist retained for final documentation
+The installation is complete, but these observations should be measured or confirmed for the permanent record:
 - radiator mounting flange alignment
 - hose neck orientation
 - clearance between radiator and fan
@@ -76,8 +87,7 @@ After assembly:
 8. recheck coolant level after cool-down
 
 ## Future follow-up items
-- verify whether the new shroud fits correctly without modification
-- record any trimming, slotting, spacing, or fabrication needed
+- photograph and measure the trimmed section of the lower shroud lip
 - document final fan depth relative to shroud
-- document whether cooling performance improved
+- record idle and road-test coolant temperatures
 - identify engine year and front accessory drive components

@@ -62,3 +62,15 @@ When taking future measurements:
 - add a photo if possible
 - record units clearly
 - if a measurement was taken during mock-up, note that it may change during final assembly
+
+## Post-installation measurements still needed
+
+The cooling-system refresh and one-wire charging conversion were completed without recording new exact dimensions. At the next service opportunity, record:
+- minimum clearance between the trimmed lower shroud lip and radiator
+- fan blade depth in the installed shroud
+- minimum fan-to-shroud clearance around the full opening
+- fan-to-radiator clearance
+- upper and lower hose inside diameters and part numbers
+- installed routing and total circuit length for the 3-foot 6 AWG alternator cables
+- installed length and routing of the 8 AWG CCA internal fuse-box feed
+- circuit-breaker cable distance from the alternator and battery-side junction

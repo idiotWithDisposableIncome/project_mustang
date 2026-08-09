@@ -20,19 +20,32 @@ This repository documents the history, decisions, measurements, parts, and work 
 - Car likely uses a small/standard-cooling radiator setup
 - Cooling/front accessory parts may be mixed-year rather than strictly 1970-correct
 
-## Current work in progress
-- Cooling system refresh
-- Replacing radiator
-- Replacing thermostat
-- Adding fan shroud
+## Current project status
+
+Last updated: 2026-08-07
+
+Recently completed:
+- installed an aluminum radiator, 180-degree thermostat, modified fan shroud, new radiator hoses, and hose anti-collapse springs
+- converted the charging system to a Tuff Stuff 7068 100-amp one-wire alternator with 6 AWG charging cables and a 125-amp circuit breaker
+- verified charging output at more than 14 volts at idle
+- installed Monroe Monro-Matic Plus front and rear shock absorbers
+- installed CJ Pony Parts 60-inch lap belts for both front seats
+- rotary-buffed and finished the exterior with a ZFE pad kit and 3D Speed All-In-One Polish & Wax
+
+Current priorities:
+- diagnose excessive steering play and unstable behavior at higher speeds on poor road surfaces
+- diagnose intermittent rich running, including automatic-choke operation and carburetor jetting
+- add a voltage gauge compatible with the one-wire charging system
+- record missing part numbers, exact completion dates, measurements, and photos
 
 ## Documentation structure
-- docs/vehicle-profile.md — baseline description of the car and known configuration
-- docs/cooling-system.md — cooling system notes, measurements, observations, and fitment decisions
-- docs/parts-log.md — parts ordered, installed, and considered
-- docs/measurements.md — measured dimensions and fitment references
-- docs/work-log.md — chronological work history and notes
-- docs/future-questions.md — open questions, things to verify, and follow-up items
+- [vehicle-profile.md](vehicle-profile.md) - baseline description of the car and known configuration
+- [cooling-system.md](cooling-system.md) - cooling-system notes, measurements, installation results, and fitment decisions
+- [parts-log.md](parts-log.md) - parts ordered, installed, and considered
+- [measurements.md](measurements.md) - measured dimensions and fitment references
+- [work-log.md](work-log.md) - chronological work history and notes
+- [future-questions.md](future-questions.md) - open questions, things to verify, and follow-up items
+- [docs/charging-system-rewire-checklist.md](docs/charging-system-rewire-checklist.md) - current one-wire charging configuration and retained legacy diagnostic reference
 
 ## Project intent
 This repository is intended to preserve both technical details and family history. Whenever possible, entries should include dates, photos, part numbers, reasons for decisions, and notes about what did or did not fit.

@@ -1,25 +1,54 @@
-# Charging System Identification and Rewire Checklist
+# Charging System Configuration and Legacy Rewire Checklist
 
 ## Overview
 
-This Mustang appears to have a **Ford external voltage regulator charging system** with a mix of replacement parts. The parts identified so far are:
+This document was originally written to diagnose a no-charge condition in the former Ford external-voltage-regulator system. Between 2026-05-31 and 2026-08-07, that arrangement was replaced with a one-wire alternator system.
+
+## Current configuration
+
+- Tuff Stuff `7068` 100-amp, 12-volt one-wire Ford alternator installed with a single V-belt pulley ([product reference](https://www.amazon.com/dp/B008NF7QLA))
+- 3-foot 6 AWG pure-copper alternator cables with 5/16-inch lugs installed; exact routing still needs to be recorded ([product reference](https://www.amazon.com/dp/B0D4497KSC))
+- 8 AWG copper-clad-aluminum wire used for the splice feeding the internal fuse box; installed length, termination method, and circuit protection still need to be recorded ([product reference](https://www.amazon.com/dp/B0FHCYL1M6))
+- 125-amp circuit breaker installed in the alternator output circuit
+- unused original external-regulator wiring dead-ended and removed from charging control
+- charging output confirmed at more than 14 volts at idle
+- original in-dash charging gauge no longer provides a useful reading with the current wiring arrangement
+- compatible voltage gauge planned
+
+Before further electrical changes:
+
+- verify that the 100-amp alternator output, installed 6 AWG cable ampacity, routing, termination temperature ratings, and 125-amp breaker rating are compatible
+- verify that the 8 AWG CCA internal fuse-box feed is protected for the wire's actual ampacity and installed conditions
+- record engine-off and running battery voltage with the same meter
+- identify whether the original dash charging instrument is an ammeter or voltmeter circuit
+- document and inspect every unused original wire to ensure it is individually insulated, secured, and protected from shorts
+
+## Previous externally regulated configuration
+
+The parts identified in the former charging system were:
 
 - **Alternator:** Prestolite `SRP-2182 NEG-GR`
 - **Starter solenoid / relay:** `C7AF-11450-A1`
 - **Voltage regulator:** Motorcraft `D4TF-10316-AA NEG`
 
-The current symptom is:
+The historical symptom was:
 
 - Car starts and runs normally
 - Battery does **not** charge while running
 - Car can be jump-started and continues to run
 
-That usually points to one or more of the following:
+That symptom commonly points to one or more of the following:
 
 - incorrect alternator/regulator wiring
 - bad regulator ground
 - open main charging lead
 - field and stator wires swapped or disconnected
+
+---
+
+## Legacy externally regulated wiring reference
+
+The remainder of this document describes the removed or bypassed external-regulator arrangement. It is retained for historical context and should not be used as the wiring plan for the current one-wire alternator.
 
 ---
 

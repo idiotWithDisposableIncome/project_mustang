@@ -59,3 +59,85 @@ The car is missing a fan shroud, and there is concern that the thermostat and/or
 - install thermostat
 - fill and burp cooling system
 - evaluate operating temperature after installation
+
+---
+
+## 2026-05-31 to 2026-08-07
+
+Exact completion dates within this range still need to be added.
+
+### Cooling system
+
+#### Work performed
+- installed the replacement aluminum radiator
+- installed the MotoRad 180-degree thermostat
+- installed the fan shroud after trimming part of its lower lip to clear the aftermarket radiator
+- installed new upper and lower radiator hoses
+- installed anti-collapse springs in the intake-side radiator hose
+
+#### Results
+- cooling-system installation is complete
+- operating temperature is reported as good
+- exact temperature readings and final fan-to-shroud measurements were not recorded
+
+### Charging system
+
+#### Work performed
+- replaced the externally regulated charging arrangement with a Tuff Stuff 7068 100-amp, 12-volt one-wire alternator
+- dead-ended the unused original external-regulator wiring rather than using it for charging control
+- installed 3-foot 6 AWG pure-copper alternator cables with 5/16-inch lugs
+- installed an 8 AWG copper-clad-aluminum splice wire to feed the internal fuse box
+- installed a 125-amp circuit breaker in the alternator output circuit for short-circuit protection
+
+#### Results
+- charging voltage is confirmed at more than 14 volts at idle
+- the original in-dash charging gauge no longer provides a useful reading with the new wiring arrangement
+- a compatible voltage gauge is planned
+
+#### Follow-up checks
+- record the circuit-breaker manufacturer and part number
+- verify the 125-amp breaker and 6 AWG charging-cable ratings are appropriate for the 100-amp alternator and installed routing
+- record the installed length, termination method, and circuit protection for the 8 AWG CCA fuse-box feed
+- identify whether the original dash instrument and wiring are an ammeter or voltmeter circuit before modifying them
+- document how each unused original charging-system wire was insulated and secured
+
+### Suspension
+
+#### Work performed
+- installed Monroe Monro-Matic Plus 33059 front shock absorbers
+- installed Monroe Monro-Matic Plus 31069 rear shock absorbers
+
+#### Results
+- installation complete
+- part details and driving impressions still need to be recorded
+
+### Safety equipment
+
+#### Work performed
+- installed CJ Pony Parts DSBBW-V 60-inch lap belts with wrinkle-finish lift latches for both front seats
+
+#### Results
+- installation complete
+- belt manufacturer, part number, mounting details, and installation photos still need to be recorded
+
+### Exterior finish
+
+#### Work performed
+- rotary-buffed the paint with a ZFE PPTYS6SET buffing-pad kit
+- finished the paint with 3D Speed All-In-One Polish & Wax
+
+#### Results
+- paint correction and waxing complete
+- product details and before-and-after photos still need to be recorded
+
+### Current issues observed
+- steering has excessive play and requires diagnosis
+- the car is challenging to control at higher speeds on poor road surfaces
+- the engine sometimes runs rich
+- possible causes of the rich condition include a sticking automatic choke or oversized carburetor jets, but neither has been confirmed
+
+### Next steps
+- inspect the complete steering system before further high-speed driving
+- diagnose the rich-running condition by checking choke operation and recording carburetor identification and tuning measurements
+- add a charging-system-compatible voltage gauge
+- add exact dates, part links, part numbers, measurements, photos, and receipts when available
